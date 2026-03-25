@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>四、React | hlsBlog</title>
+    <meta name="generator" content="VuePress 1.9.10">
+    <link rel="icon" href="/hlsBlog/logo2.png">
+    <meta name="description" content="不积硅步无以至千里">
+    
+    <link rel="preload" href="/hlsBlog/assets/css/0.styles.100cf468.css" as="style"><link rel="preload" href="/hlsBlog/assets/js/app.5d8db86f.js" as="script"><link rel="preload" href="/hlsBlog/assets/js/2.df027c1d.js" as="script"><link rel="preload" href="/hlsBlog/assets/js/1.a043f648.js" as="script"><link rel="preload" href="/hlsBlog/assets/js/66.6343d555.js" as="script"><link rel="prefetch" href="/hlsBlog/assets/js/10.a3d9b703.js"><link rel="prefetch" href="/hlsBlog/assets/js/11.98342e36.js"><link rel="prefetch" href="/hlsBlog/assets/js/12.266dfd6f.js"><link rel="prefetch" href="/hlsBlog/assets/js/13.18ca1f6a.js"><link rel="prefetch" href="/hlsBlog/assets/js/14.cde5f31f.js"><link rel="prefetch" href="/hlsBlog/assets/js/15.9b0bc463.js"><link rel="prefetch" href="/hlsBlog/assets/js/16.83db02e9.js"><link rel="prefetch" href="/hlsBlog/assets/js/17.1a5d9c36.js"><link rel="prefetch" href="/hlsBlog/assets/js/18.297634e9.js"><link rel="prefetch" href="/hlsBlog/assets/js/19.9f45ee24.js"><link rel="prefetch" href="/hlsBlog/assets/js/20.9e1d6e3d.js"><link rel="prefetch" href="/hlsBlog/assets/js/21.ec2426e4.js"><link rel="prefetch" href="/hlsBlog/assets/js/22.a6caf6f6.js"><link rel="prefetch" href="/hlsBlog/assets/js/23.0209feb0.js"><link rel="prefetch" href="/hlsBlog/assets/js/24.9f1dd2c9.js"><link rel="prefetch" href="/hlsBlog/assets/js/25.cf7a9a9d.js"><link rel="prefetch" href="/hlsBlog/assets/js/26.4d0e3af7.js"><link rel="prefetch" href="/hlsBlog/assets/js/27.6387535e.js"><link rel="prefetch" href="/hlsBlog/assets/js/28.3120dd59.js"><link rel="prefetch" href="/hlsBlog/assets/js/29.03879f0d.js"><link rel="prefetch" href="/hlsBlog/assets/js/3.ee0f16e7.js"><link rel="prefetch" href="/hlsBlog/assets/js/30.8f240158.js"><link rel="prefetch" href="/hlsBlog/assets/js/31.b3d21a37.js"><link rel="prefetch" href="/hlsBlog/assets/js/32.6b8c18f3.js"><link rel="prefetch" href="/hlsBlog/assets/js/33.3d4f8e48.js"><link rel="prefetch" href="/hlsBlog/assets/js/34.1834c40e.js"><link rel="prefetch" href="/hlsBlog/assets/js/35.55ef5acb.js"><link rel="prefetch" href="/hlsBlog/assets/js/36.610f9057.js"><link rel="prefetch" href="/hlsBlog/assets/js/37.93341cc9.js"><link rel="prefetch" href="/hlsBlog/assets/js/38.00ec6b53.js"><link rel="prefetch" href="/hlsBlog/assets/js/39.68c864bb.js"><link rel="prefetch" href="/hlsBlog/assets/js/4.824b3137.js"><link rel="prefetch" href="/hlsBlog/assets/js/40.e063f81f.js"><link rel="prefetch" href="/hlsBlog/assets/js/41.9b3c9838.js"><link rel="prefetch" href="/hlsBlog/assets/js/42.15df2bd3.js"><link rel="prefetch" href="/hlsBlog/assets/js/43.3c58a688.js"><link rel="prefetch" href="/hlsBlog/assets/js/44.ad997337.js"><link rel="prefetch" href="/hlsBlog/assets/js/45.51ca2883.js"><link rel="prefetch" href="/hlsBlog/assets/js/46.200e847a.js"><link rel="prefetch" href="/hlsBlog/assets/js/47.e1256604.js"><link rel="prefetch" href="/hlsBlog/assets/js/48.ead0cb42.js"><link rel="prefetch" href="/hlsBlog/assets/js/49.53a1b1f6.js"><link rel="prefetch" href="/hlsBlog/assets/js/5.232742d8.js"><link rel="prefetch" href="/hlsBlog/assets/js/50.3693c658.js"><link rel="prefetch" href="/hlsBlog/assets/js/51.6e02de06.js"><link rel="prefetch" href="/hlsBlog/assets/js/52.7e220eb9.js"><link rel="prefetch" href="/hlsBlog/assets/js/53.0384c672.js"><link rel="prefetch" href="/hlsBlog/assets/js/54.d2910057.js"><link rel="prefetch" href="/hlsBlog/assets/js/55.33db0965.js"><link rel="prefetch" href="/hlsBlog/assets/js/56.15c9c932.js"><link rel="prefetch" href="/hlsBlog/assets/js/57.6ebacecd.js"><link rel="prefetch" href="/hlsBlog/assets/js/58.bdb12501.js"><link rel="prefetch" href="/hlsBlog/assets/js/59.1cc6a6d1.js"><link rel="prefetch" href="/hlsBlog/assets/js/6.2938a40f.js"><link rel="prefetch" href="/hlsBlog/assets/js/60.7f9eb459.js"><link rel="prefetch" href="/hlsBlog/assets/js/61.d632be0f.js"><link rel="prefetch" href="/hlsBlog/assets/js/62.1cb3fb51.js"><link rel="prefetch" href="/hlsBlog/assets/js/63.167c0b6e.js"><link rel="prefetch" href="/hlsBlog/assets/js/64.6ab7323a.js"><link rel="prefetch" href="/hlsBlog/assets/js/65.83835134.js"><link rel="prefetch" href="/hlsBlog/assets/js/67.650936e3.js"><link rel="prefetch" href="/hlsBlog/assets/js/68.3e378008.js"><link rel="prefetch" href="/hlsBlog/assets/js/69.20193198.js"><link rel="prefetch" href="/hlsBlog/assets/js/7.6eb1ef29.js"><link rel="prefetch" href="/hlsBlog/assets/js/vendors~docsearch.5f0b998f.js">
+    <link rel="stylesheet" href="/hlsBlog/assets/css/0.styles.100cf468.css">
+  </head>
+  <body>
+    <div id="app" data-server-rendered="true"><div class="theme-container"><header class="navbar"><div class="sidebar-button"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 448 512" class="icon"><path fill="currentColor" d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"></path></svg></div> <a href="/hlsBlog/" class="home-link router-link-active"><!----> <span class="site-name">hlsBlog</span></a> <div class="links"><div class="search-box"><input aria-label="Search" autocomplete="off" spellcheck="false" value=""> <!----></div> <nav class="nav-links can-hide"><div class="nav-item"><a href="/hlsBlog/bagu/" class="nav-link">
+  八股文合集
+</a></div><div class="nav-item"><a href="/hlsBlog/engineering/" class="nav-link">
+  前端工程化
+</a></div><div class="nav-item"><a href="/hlsBlog/sourceCode/" class="nav-link router-link-active">
+  源码系列
+</a></div><div class="nav-item"><a href="/hlsBlog/base/" class="nav-link">
+  前端基础
+</a></div><div class="nav-item"><a href="/hlsBlog/agent/" class="nav-link">
+  agent
+</a></div><div class="nav-item"><a href="/hlsBlog/vue/" class="nav-link">
+  Vue
+</a></div><div class="nav-item"><a href="/hlsBlog/backEnd/" class="nav-link">
+  后端
+</a></div><div class="nav-item"><a href="/hlsBlog/data/" class="nav-link">
+  数据结构与算法
+</a></div><div class="nav-item"><a href="/hlsBlog/openSource/" class="nav-link">
+  开源&amp;文章
+</a></div> <!----></nav></div></header> <div class="sidebar-mask"></div> <aside class="sidebar"><nav class="nav-links"><div class="nav-item"><a href="/hlsBlog/bagu/" class="nav-link">
+  八股文合集
+</a></div><div class="nav-item"><a href="/hlsBlog/engineering/" class="nav-link">
+  前端工程化
+</a></div><div class="nav-item"><a href="/hlsBlog/sourceCode/" class="nav-link router-link-active">
+  源码系列
+</a></div><div class="nav-item"><a href="/hlsBlog/base/" class="nav-link">
+  前端基础
+</a></div><div class="nav-item"><a href="/hlsBlog/agent/" class="nav-link">
+  agent
+</a></div><div class="nav-item"><a href="/hlsBlog/vue/" class="nav-link">
+  Vue
+</a></div><div class="nav-item"><a href="/hlsBlog/backEnd/" class="nav-link">
+  后端
+</a></div><div class="nav-item"><a href="/hlsBlog/data/" class="nav-link">
+  数据结构与算法
+</a></div><div class="nav-item"><a href="/hlsBlog/openSource/" class="nav-link">
+  开源&amp;文章
+</a></div> <!----></nav>  <ul class="sidebar-links"><li><a href="/hlsBlog/sourceCode/" aria-current="page" class="sidebar-link">一、Vue2</a></li><li><a href="/hlsBlog/sourceCode/Vue3.html" class="sidebar-link">二、Vue3</a></li><li><a href="/hlsBlog/sourceCode/Vuex.html" class="sidebar-link">三、Vuex</a></li><li><a href="/hlsBlog/sourceCode/React.html" aria-current="page" class="active sidebar-link">四、React</a><ul class="sidebar-sub-headers"><li class="sidebar-sub-header"><a href="/hlsBlog/sourceCode/React.html#_1、react-架构概览" class="sidebar-link">1、React 架构概览</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/sourceCode/React.html#_2、fiber-架构" class="sidebar-link">2、Fiber 架构</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/sourceCode/React.html#_3、调度机制-scheduler" class="sidebar-link">3、调度机制（Scheduler）</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/sourceCode/React.html#_4、协调过程-reconciliation" class="sidebar-link">4、协调过程（Reconciliation）</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/sourceCode/React.html#_5、hooks-原理" class="sidebar-link">5、Hooks 原理</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/sourceCode/React.html#_6、合成事件系统" class="sidebar-link">6、合成事件系统</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/sourceCode/React.html#_7、concurrent-mode" class="sidebar-link">7、Concurrent Mode</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/sourceCode/React.html#_8、react-18-新特性" class="sidebar-link">8、React 18 新特性</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/sourceCode/React.html#_9、总结" class="sidebar-link">9、总结</a></li></ul></li></ul> </aside> <main class="page"> <div class="theme-default-content content__default"><h1 id="四、react"><a href="#四、react" class="header-anchor">#</a> 四、React</h1> <h2 id="_1、react-架构概览"><a href="#_1、react-架构概览" class="header-anchor">#</a> 1、React 架构概览</h2> <h3 id="_1-1-react-16-的三层架构"><a href="#_1-1-react-16-的三层架构" class="header-anchor">#</a> 1.1 React 16+ 的三层架构</h3> <p>React 16 引入了 Fiber 架构，将整个渲染过程分成了三层：</p> <div class="language- extra-class"><pre class="language-text"><code>┌─────────────────────────────────────┐
+│      Scheduler（调度器）          │
+│  - 任务调度                       │
+│  - 时间切片                       │
+│  - 优先级管理                     │
+└──────────────┬──────────────────┘
+               │
+┌──────────────▼──────────────────┐
+│      Reconciler（协调器）         │
+│  - Diff 算法                     │
+│  - Fiber 树构建                   │
+│  - 副作用收集                     │
+└──────────────┬──────────────────┘
+               │
+┌──────────────▼──────────────────┐
+│      Renderer（渲染器）           │
+│  - DOM 操作                      │
+│  - 平台适配（DOM/Canvas等）      │
+└─────────────────────────────────┘
+</code></pre></div><h3 id="_1-2-核心概念"><a href="#_1-2-核心概念" class="header-anchor">#</a> 1.2 核心概念</h3> <ul><li><strong>Scheduler（调度器）</strong>：负责调度任务的执行，实现时间切片和优先级管理</li> <li><strong>Reconciler（协调器）</strong>：负责 Diff 算法和 Fiber 树的构建，找出变化的部分</li> <li><strong>Renderer（渲染器）</strong>：负责将变化渲染到具体的平台（DOM、Canvas 等）</li></ul> <h2 id="_2、fiber-架构"><a href="#_2、fiber-架构" class="header-anchor">#</a> 2、Fiber 架构</h2> <h3 id="_2-1-什么是-fiber"><a href="#_2-1-什么是-fiber" class="header-anchor">#</a> 2.1 什么是 Fiber？</h3> <p>Fiber 是 React 16 引入的新的协调算法，它将渲染工作分解为小的工作单元，可以被中断和恢复。</p> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// Fiber 节点的数据结构（简化版）</span>
+<span class="token keyword">const</span> fiberNode <span class="token operator">=</span> <span class="token punctuation">{</span>
+  <span class="token comment">// 节点类型</span>
+  <span class="token literal-property property">tag</span><span class="token operator">:</span> HostComponent<span class="token punctuation">,</span> <span class="token comment">// FunctionComponent, ClassComponent, HostComponent 等</span>
+  
+  <span class="token comment">// 节点属性</span>
+  <span class="token literal-property property">type</span><span class="token operator">:</span> <span class="token string">'div'</span><span class="token punctuation">,</span>
+  <span class="token literal-property property">key</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>
+  <span class="token literal-property property">props</span><span class="token operator">:</span> <span class="token punctuation">{</span> <span class="token literal-property property">className</span><span class="token operator">:</span> <span class="token string">'app'</span> <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  
+  <span class="token comment">// Fiber 树结构</span>
+  <span class="token keyword">return</span><span class="token operator">:</span> parentFiber<span class="token punctuation">,</span>    <span class="token comment">// 父节点</span>
+  <span class="token literal-property property">child</span><span class="token operator">:</span> firstChildFiber<span class="token punctuation">,</span> <span class="token comment">// 第一个子节点</span>
+  <span class="token literal-property property">sibling</span><span class="token operator">:</span> nextFiber<span class="token punctuation">,</span>     <span class="token comment">// 下一个兄弟节点</span>
+  
+  <span class="token comment">// 状态管理</span>
+  <span class="token literal-property property">memoizedState</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>    <span class="token comment">// 用于存储 state、hooks 等</span>
+  <span class="token literal-property property">memoizedProps</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>    <span class="token comment">// 上次渲染的 props</span>
+  <span class="token literal-property property">pendingProps</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>     <span class="token comment">// 待处理的 props</span>
+  
+  <span class="token comment">// 副作用</span>
+  <span class="token literal-property property">flags</span><span class="token operator">:</span> NoFlags<span class="token punctuation">,</span>         <span class="token comment">// 副作用标记</span>
+  <span class="token literal-property property">subtreeFlags</span><span class="token operator">:</span> NoFlags<span class="token punctuation">,</span>   <span class="token comment">// 子树副作用标记</span>
+  
+  <span class="token comment">// 调度相关</span>
+  <span class="token literal-property property">lanes</span><span class="token operator">:</span> NoLanes<span class="token punctuation">,</span>         <span class="token comment">// 优先级车道</span>
+  <span class="token literal-property property">alternate</span><span class="token operator">:</span> currentFiber<span class="token punctuation">,</span> <span class="token comment">// 双缓存指针</span>
+<span class="token punctuation">}</span><span class="token punctuation">;</span>
+</code></pre></div><h3 id="_2-2-双缓存技术"><a href="#_2-2-双缓存技术" class="header-anchor">#</a> 2.2 双缓存技术</h3> <p>React 使用双缓存技术来优化更新性能：</p> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// current 树：当前屏幕上显示的树</span>
+<span class="token comment">// workInProgress 树：正在构建的树</span>
+
+<span class="token keyword">function</span> <span class="token function">commitRoot</span><span class="token punctuation">(</span><span class="token parameter">root</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token comment">// 将 workInProgress 树切换为 current 树</span>
+  <span class="token keyword">const</span> finishedWork <span class="token operator">=</span> root<span class="token punctuation">.</span>finishedWork<span class="token punctuation">;</span>
+  root<span class="token punctuation">.</span>current <span class="token operator">=</span> finishedWork<span class="token punctuation">;</span>
+  
+  <span class="token comment">// 执行副作用（DOM 操作）</span>
+  <span class="token function">commitMutationEffects</span><span class="token punctuation">(</span>root<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token function">commitLayoutEffects</span><span class="token punctuation">(</span>root<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="_2-3-fiber-遍历算法"><a href="#_2-3-fiber-遍历算法" class="header-anchor">#</a> 2.3 Fiber 遍历算法</h3> <p>Fiber 使用深度优先遍历，但可以被中断：</p> <div class="language-js extra-class"><pre class="language-js"><code><span class="token keyword">function</span> <span class="token function">workLoopSync</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">while</span> <span class="token punctuation">(</span>workInProgress <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token function">performUnitOfWork</span><span class="token punctuation">(</span>workInProgress<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">function</span> <span class="token function">performUnitOfWork</span><span class="token punctuation">(</span><span class="token parameter">unitOfWork</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token comment">// 1. beginWork：处理当前节点</span>
+  <span class="token keyword">const</span> next <span class="token operator">=</span> <span class="token function">beginWork</span><span class="token punctuation">(</span>unitOfWork<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>next <span class="token operator">===</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token comment">// 2. completeUnitOfWork：完成当前节点</span>
+    <span class="token function">completeUnitOfWork</span><span class="token punctuation">(</span>unitOfWork<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+    workInProgress <span class="token operator">=</span> next<span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">function</span> <span class="token function">completeUnitOfWork</span><span class="token punctuation">(</span><span class="token parameter">unitOfWork</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">let</span> completedWork <span class="token operator">=</span> unitOfWork<span class="token punctuation">;</span>
+  <span class="token keyword">do</span> <span class="token punctuation">{</span>
+    <span class="token function">completeWork</span><span class="token punctuation">(</span>completedWork<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token keyword">const</span> siblingFiber <span class="token operator">=</span> completedWork<span class="token punctuation">.</span>sibling<span class="token punctuation">;</span>
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>siblingFiber <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      workInProgress <span class="token operator">=</span> siblingFiber<span class="token punctuation">;</span>
+      <span class="token keyword">return</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    completedWork <span class="token operator">=</span> completedWork<span class="token punctuation">.</span>return<span class="token punctuation">;</span>
+  <span class="token punctuation">}</span> <span class="token keyword">while</span> <span class="token punctuation">(</span>completedWork <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="_3、调度机制-scheduler"><a href="#_3、调度机制-scheduler" class="header-anchor">#</a> 3、调度机制（Scheduler）</h2> <h3 id="_3-1-时间切片"><a href="#_3-1-时间切片" class="header-anchor">#</a> 3.1 时间切片</h3> <p>React 使用 <code>requestIdleCallback</code> 和 <code>MessageChannel</code> 实现时间切片：</p> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// 时间切片实现（简化版）</span>
+<span class="token keyword">let</span> workInProgressRoot <span class="token operator">=</span> <span class="token keyword">null</span><span class="token punctuation">;</span>
+<span class="token keyword">let</span> workInProgressRootRenderLanes <span class="token operator">=</span> NoLanes<span class="token punctuation">;</span>
+
+<span class="token keyword">function</span> <span class="token function">scheduleCallback</span><span class="token punctuation">(</span><span class="token parameter">priorityLevel<span class="token punctuation">,</span> callback</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> currentTime <span class="token operator">=</span> <span class="token function">getCurrentTime</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token keyword">const</span> startTime <span class="token operator">=</span> currentTime<span class="token punctuation">;</span>
+  
+  <span class="token keyword">const</span> newTask <span class="token operator">=</span> <span class="token punctuation">{</span>
+    <span class="token literal-property property">id</span><span class="token operator">:</span> taskIdCounter<span class="token operator">++</span><span class="token punctuation">,</span>
+    callback<span class="token punctuation">,</span>
+    priorityLevel<span class="token punctuation">,</span>
+    startTime<span class="token punctuation">,</span>
+    <span class="token literal-property property">expirationTime</span><span class="token operator">:</span> startTime <span class="token operator">+</span> timeout<span class="token punctuation">,</span>
+    <span class="token literal-property property">sortIndex</span><span class="token operator">:</span> <span class="token operator">-</span><span class="token number">1</span><span class="token punctuation">,</span>
+  <span class="token punctuation">}</span><span class="token punctuation">;</span>
+  
+  <span class="token function">push</span><span class="token punctuation">(</span>taskQueue<span class="token punctuation">,</span> newTask<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token function">requestHostCallback</span><span class="token punctuation">(</span>flushWork<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">function</span> <span class="token function">flushWork</span><span class="token punctuation">(</span><span class="token parameter">hasTimeRemaining<span class="token punctuation">,</span> initialTime</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> currentTime <span class="token operator">=</span> initialTime<span class="token punctuation">;</span>
+  <span class="token keyword">let</span> currentTask <span class="token operator">=</span> <span class="token function">peek</span><span class="token punctuation">(</span>taskQueue<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  
+  <span class="token keyword">while</span> <span class="token punctuation">(</span>currentTask <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>enableSchedulerDebugging <span class="token operator">&amp;&amp;</span> isSchedulerPaused<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token keyword">break</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    
+    <span class="token keyword">const</span> callback <span class="token operator">=</span> currentTask<span class="token punctuation">.</span>callback<span class="token punctuation">;</span>
+    <span class="token keyword">const</span> didUserCallbackTimeout <span class="token operator">=</span> currentTask<span class="token punctuation">.</span>expirationTime <span class="token operator">&lt;=</span> currentTime<span class="token punctuation">;</span>
+    
+    <span class="token keyword">const</span> continuationCallback <span class="token operator">=</span> <span class="token function">callback</span><span class="token punctuation">(</span>didUserCallbackTimeout<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    
+    <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token keyword">typeof</span> continuationCallback <span class="token operator">===</span> <span class="token string">'function'</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      currentTask<span class="token punctuation">.</span>callback <span class="token operator">=</span> continuationCallback<span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+      <span class="token function">pop</span><span class="token punctuation">(</span>taskQueue<span class="token punctuation">,</span> currentTask<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    
+    currentTask <span class="token operator">=</span> <span class="token function">peek</span><span class="token punctuation">(</span>taskQueue<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="_3-2-优先级管理"><a href="#_3-2-优先级管理" class="header-anchor">#</a> 3.2 优先级管理</h3> <p>React 使用 Lane 模型来管理优先级：</p> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// Lane 定义（32位整数，每个位代表一个优先级）</span>
+<span class="token keyword">const</span> NoLanes <span class="token operator">=</span> <span class="token number">0b00000000000000000000000000000000</span><span class="token punctuation">;</span>
+<span class="token keyword">const</span> NoLane <span class="token operator">=</span> <span class="token number">0b00000000000000000000000000000000</span><span class="token punctuation">;</span>
+
+<span class="token keyword">const</span> SyncLane <span class="token operator">=</span> <span class="token number">0b00000000000000000000000000000001</span><span class="token punctuation">;</span>
+<span class="token keyword">const</span> InputContinuousLane <span class="token operator">=</span> <span class="token number">0b00000000000000000000000000000100</span><span class="token punctuation">;</span>
+<span class="token keyword">const</span> DefaultLane <span class="token operator">=</span> <span class="token number">0b00000000000000000000000000010000</span><span class="token punctuation">;</span>
+<span class="token keyword">const</span> TransitionLane1 <span class="token operator">=</span> <span class="token number">0b00000000000000000000000000100000</span><span class="token punctuation">;</span>
+<span class="token keyword">const</span> TransitionLane2 <span class="token operator">=</span> <span class="token number">0b00000000000000000000000001000000</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Lane 操作</span>
+<span class="token keyword">function</span> <span class="token function">getHighestPriorityLanes</span><span class="token punctuation">(</span><span class="token parameter">lanes</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">return</span> lanes <span class="token operator">&amp;</span> <span class="token operator">-</span>lanes<span class="token punctuation">;</span> <span class="token comment">// 获取最低位的 1</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">function</span> <span class="token function">mergeLanes</span><span class="token punctuation">(</span><span class="token parameter">a<span class="token punctuation">,</span> b</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">return</span> a <span class="token operator">|</span> b<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">function</span> <span class="token function">removeLanes</span><span class="token punctuation">(</span><span class="token parameter">set<span class="token punctuation">,</span> subset</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">return</span> set <span class="token operator">&amp;</span> <span class="token operator">~</span>subset<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="_4、协调过程-reconciliation"><a href="#_4、协调过程-reconciliation" class="header-anchor">#</a> 4、协调过程（Reconciliation）</h2> <h3 id="_4-1-diff-算法"><a href="#_4-1-diff-算法" class="header-anchor">#</a> 4.1 Diff 算法</h3> <p>React 的 Diff 算法基于三个假设：</p> <ol><li>不同类型的元素会产生不同的树</li> <li>开发者可以通过 <code>key</code> 暗示哪些子元素是稳定的</li> <li>只对同层级节点进行比较</li></ol> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// Diff 算法核心（简化版）</span>
+<span class="token keyword">function</span> <span class="token function">reconcileChildrenArray</span><span class="token punctuation">(</span>
+  <span class="token parameter">returnFiber<span class="token punctuation">,</span>
+  currentFirstChild<span class="token punctuation">,</span>
+  newChildren<span class="token punctuation">,</span>
+  lanes</span>
+<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">let</span> resultingFirstChild <span class="token operator">=</span> <span class="token keyword">null</span><span class="token punctuation">;</span>
+  <span class="token keyword">let</span> previousNewFiber <span class="token operator">=</span> <span class="token keyword">null</span><span class="token punctuation">;</span>
+  <span class="token keyword">let</span> oldFiber <span class="token operator">=</span> currentFirstChild<span class="token punctuation">;</span>
+  <span class="token keyword">let</span> lastPlacedIndex <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span>
+  <span class="token keyword">let</span> newIdx <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span>
+  <span class="token keyword">let</span> nextOldFiber <span class="token operator">=</span> <span class="token keyword">null</span><span class="token punctuation">;</span>
+  
+  <span class="token comment">// 第一轮遍历：处理更新的节点</span>
+  <span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token punctuation">;</span> oldFiber <span class="token operator">!==</span> <span class="token keyword">null</span> <span class="token operator">&amp;&amp;</span> newIdx <span class="token operator">&lt;</span> newChildren<span class="token punctuation">.</span>length<span class="token punctuation">;</span> newIdx<span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>oldFiber<span class="token punctuation">.</span>index <span class="token operator">&gt;</span> newIdx<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      nextOldFiber <span class="token operator">=</span> oldFiber<span class="token punctuation">;</span>
+      oldFiber <span class="token operator">=</span> <span class="token keyword">null</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+      nextOldFiber <span class="token operator">=</span> oldFiber<span class="token punctuation">.</span>sibling<span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    
+    <span class="token keyword">const</span> newFiber <span class="token operator">=</span> <span class="token function">updateSlot</span><span class="token punctuation">(</span>returnFiber<span class="token punctuation">,</span> oldFiber<span class="token punctuation">,</span> newChildren<span class="token punctuation">[</span>newIdx<span class="token punctuation">]</span><span class="token punctuation">,</span> lanes<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>newFiber <span class="token operator">===</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token keyword">if</span> <span class="token punctuation">(</span>oldFiber <span class="token operator">===</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        oldFiber <span class="token operator">=</span> nextOldFiber<span class="token punctuation">;</span>
+      <span class="token punctuation">}</span>
+      <span class="token keyword">break</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>shouldTrackSideEffects<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token keyword">if</span> <span class="token punctuation">(</span>oldFiber <span class="token operator">&amp;&amp;</span> newFiber<span class="token punctuation">.</span>alternate <span class="token operator">===</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        oldFiber<span class="token punctuation">.</span>flags <span class="token operator">=</span> ChildDeletion<span class="token punctuation">;</span>
+      <span class="token punctuation">}</span>
+    <span class="token punctuation">}</span>
+    
+    <span class="token function">placeChild</span><span class="token punctuation">(</span>newFiber<span class="token punctuation">,</span> lastPlacedIndex<span class="token punctuation">,</span> newIdx<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>previousNewFiber <span class="token operator">===</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      resultingFirstChild <span class="token operator">=</span> newFiber<span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+      previousNewFiber<span class="token punctuation">.</span>sibling <span class="token operator">=</span> newFiber<span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    
+    previousNewFiber <span class="token operator">=</span> newFiber<span class="token punctuation">;</span>
+    oldFiber <span class="token operator">=</span> nextOldFiber<span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+  
+  <span class="token comment">// 第二轮遍历：处理剩余的新节点</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>newIdx <span class="token operator">&lt;</span> newChildren<span class="token punctuation">.</span>length<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">const</span> newChildrenRemaining <span class="token operator">=</span> newChildren<span class="token punctuation">.</span><span class="token function">slice</span><span class="token punctuation">(</span>newIdx<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token keyword">return</span> <span class="token function">placeSingleChild</span><span class="token punctuation">(</span>
+      <span class="token function">reconcileChildFibers</span><span class="token punctuation">(</span>returnFiber<span class="token punctuation">,</span> currentFirstChild<span class="token punctuation">,</span> newChildrenRemaining<span class="token punctuation">,</span> lanes<span class="token punctuation">)</span>
+    <span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+  
+  <span class="token comment">// 第三轮遍历：删除剩余的旧节点</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>oldFiber <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token function">deleteRemainingChildren</span><span class="token punctuation">(</span>returnFiber<span class="token punctuation">,</span> oldFiber<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+  
+  <span class="token keyword">return</span> resultingFirstChild<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="_4-2-key-的作用"><a href="#_4-2-key-的作用" class="header-anchor">#</a> 4.2 Key 的作用</h3> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// 使用 key 优化 Diff</span>
+<span class="token keyword">function</span> <span class="token function">updateElement</span><span class="token punctuation">(</span>
+  <span class="token parameter">returnFiber<span class="token punctuation">,</span>
+  currentFiber<span class="token punctuation">,</span>
+  element<span class="token punctuation">,</span>
+  lanes</span>
+<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> elementType <span class="token operator">=</span> element<span class="token punctuation">.</span>type<span class="token punctuation">;</span>
+  
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>currentFiber <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">const</span> sameType <span class="token operator">=</span> currentFiber<span class="token punctuation">.</span>elementType <span class="token operator">===</span> elementType<span class="token punctuation">;</span>
+    
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>sameType<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token comment">// 复用节点</span>
+      <span class="token keyword">const</span> existing <span class="token operator">=</span> <span class="token function">useFiber</span><span class="token punctuation">(</span>currentFiber<span class="token punctuation">,</span> element<span class="token punctuation">.</span>props<span class="token punctuation">)</span><span class="token punctuation">;</span>
+      existing<span class="token punctuation">.</span>return <span class="token operator">=</span> returnFiber<span class="token punctuation">;</span>
+      <span class="token keyword">return</span> existing<span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">}</span>
+  
+  <span class="token comment">// 创建新节点</span>
+  <span class="token keyword">const</span> created <span class="token operator">=</span> <span class="token function">createFiberFromElement</span><span class="token punctuation">(</span>element<span class="token punctuation">,</span> returnFiber<span class="token punctuation">.</span>mode<span class="token punctuation">,</span> lanes<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  created<span class="token punctuation">.</span>return <span class="token operator">=</span> returnFiber<span class="token punctuation">;</span>
+  <span class="token keyword">return</span> created<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="_5、hooks-原理"><a href="#_5、hooks-原理" class="header-anchor">#</a> 5、Hooks 原理</h2> <h3 id="_5-1-hooks-的数据结构"><a href="#_5-1-hooks-的数据结构" class="header-anchor">#</a> 5.1 Hooks 的数据结构</h3> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// Hooks 链表结构</span>
+<span class="token keyword">const</span> hook <span class="token operator">=</span> <span class="token punctuation">{</span>
+  <span class="token literal-property property">memoizedState</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>  <span class="token comment">// 存储状态值</span>
+  <span class="token literal-property property">baseState</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>     <span class="token comment">// 基础状态</span>
+  <span class="token literal-property property">baseQueue</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>     <span class="token comment">// 基础更新队列</span>
+  <span class="token literal-property property">queue</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>         <span class="token comment">// 更新队列</span>
+  <span class="token literal-property property">next</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>          <span class="token comment">// 下一个 hook</span>
+<span class="token punctuation">}</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Fiber 节点中的 hooks</span>
+fiber<span class="token punctuation">.</span>memoizedState <span class="token operator">=</span> firstHook<span class="token punctuation">;</span> <span class="token comment">// 指向第一个 hook</span>
+</code></pre></div><h3 id="_5-2-usestate-实现"><a href="#_5-2-usestate-实现" class="header-anchor">#</a> 5.2 useState 实现</h3> <div class="language-js extra-class"><pre class="language-js"><code><span class="token keyword">function</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token parameter">initialState</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> hook <span class="token operator">=</span> <span class="token function">updateWorkInProgressHook</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token keyword">const</span> queue <span class="token operator">=</span> hook<span class="token punctuation">.</span>queue<span class="token punctuation">;</span>
+  
+  <span class="token keyword">const</span> current <span class="token operator">=</span> currentHook<span class="token punctuation">;</span>
+  <span class="token keyword">const</span> pendingQueue <span class="token operator">=</span> queue<span class="token punctuation">.</span>pending<span class="token punctuation">;</span>
+  
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>pendingQueue <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token comment">// 计算新状态</span>
+    <span class="token keyword">let</span> newState <span class="token operator">=</span> current<span class="token punctuation">.</span>memoizedState<span class="token punctuation">;</span>
+    <span class="token keyword">let</span> update <span class="token operator">=</span> pendingQueue<span class="token punctuation">;</span>
+    
+    <span class="token keyword">do</span> <span class="token punctuation">{</span>
+      <span class="token keyword">const</span> action <span class="token operator">=</span> update<span class="token punctuation">.</span>action<span class="token punctuation">;</span>
+      newState <span class="token operator">=</span> <span class="token keyword">typeof</span> action <span class="token operator">===</span> <span class="token string">'function'</span> <span class="token operator">?</span> <span class="token function">action</span><span class="token punctuation">(</span>newState<span class="token punctuation">)</span> <span class="token operator">:</span> action<span class="token punctuation">;</span>
+      update <span class="token operator">=</span> update<span class="token punctuation">.</span>next<span class="token punctuation">;</span>
+    <span class="token punctuation">}</span> <span class="token keyword">while</span> <span class="token punctuation">(</span>update <span class="token operator">!==</span> pendingQueue<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    
+    hook<span class="token punctuation">.</span>memoizedState <span class="token operator">=</span> newState<span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+  
+  <span class="token keyword">const</span> dispatch <span class="token operator">=</span> <span class="token function">dispatchAction</span><span class="token punctuation">.</span><span class="token function">bind</span><span class="token punctuation">(</span><span class="token keyword">null</span><span class="token punctuation">,</span> currentlyRenderingFiber<span class="token punctuation">,</span> queue<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token keyword">return</span> <span class="token punctuation">[</span>hook<span class="token punctuation">.</span>memoizedState<span class="token punctuation">,</span> dispatch<span class="token punctuation">]</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">function</span> <span class="token function">dispatchAction</span><span class="token punctuation">(</span><span class="token parameter">fiber<span class="token punctuation">,</span> queue<span class="token punctuation">,</span> action</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> update <span class="token operator">=</span> <span class="token punctuation">{</span>
+    action<span class="token punctuation">,</span>
+    <span class="token literal-property property">next</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>
+  <span class="token punctuation">}</span><span class="token punctuation">;</span>
+  
+  <span class="token keyword">const</span> pending <span class="token operator">=</span> queue<span class="token punctuation">.</span>pending<span class="token punctuation">;</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>pending <span class="token operator">===</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    update<span class="token punctuation">.</span>next <span class="token operator">=</span> update<span class="token punctuation">;</span>
+  <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+    update<span class="token punctuation">.</span>next <span class="token operator">=</span> pending<span class="token punctuation">.</span>next<span class="token punctuation">;</span>
+    pending<span class="token punctuation">.</span>next <span class="token operator">=</span> update<span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+  queue<span class="token punctuation">.</span>pending <span class="token operator">=</span> update<span class="token punctuation">;</span>
+  
+  <span class="token comment">// 触发更新</span>
+  <span class="token function">scheduleUpdateOnFiber</span><span class="token punctuation">(</span>fiber<span class="token punctuation">,</span> SyncLane<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="_5-3-useeffect-实现"><a href="#_5-3-useeffect-实现" class="header-anchor">#</a> 5.3 useEffect 实现</h3> <div class="language-js extra-class"><pre class="language-js"><code><span class="token keyword">function</span> <span class="token function">useEffect</span><span class="token punctuation">(</span><span class="token parameter">create<span class="token punctuation">,</span> deps</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> hook <span class="token operator">=</span> <span class="token function">updateWorkInProgressHook</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token keyword">const</span> nextDeps <span class="token operator">=</span> deps <span class="token operator">===</span> <span class="token keyword">undefined</span> <span class="token operator">?</span> <span class="token keyword">null</span> <span class="token operator">:</span> deps<span class="token punctuation">;</span>
+  
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>currentHook <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">const</span> prevEffect <span class="token operator">=</span> currentHook<span class="token punctuation">.</span>memoizedState<span class="token punctuation">;</span>
+    <span class="token keyword">const</span> prevDeps <span class="token operator">=</span> prevEffect<span class="token punctuation">.</span>deps<span class="token punctuation">;</span>
+    
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>nextDeps <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token keyword">const</span> <span class="token literal-property property">prevDepsArray</span><span class="token operator">:</span> Array<span class="token operator">&lt;</span>mixed<span class="token operator">&gt;</span> <span class="token operator">=</span> prevDeps<span class="token punctuation">;</span>
+      <span class="token keyword">const</span> <span class="token literal-property property">nextDepsArray</span><span class="token operator">:</span> Array<span class="token operator">&lt;</span>mixed<span class="token operator">&gt;</span> <span class="token operator">=</span> nextDeps<span class="token punctuation">;</span>
+      
+      <span class="token comment">// 比较依赖</span>
+      <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token function">areHookInputsEqual</span><span class="token punctuation">(</span>nextDepsArray<span class="token punctuation">,</span> prevDepsArray<span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token function">pushEffect</span><span class="token punctuation">(</span>HookPassive<span class="token punctuation">,</span> create<span class="token punctuation">,</span> <span class="token keyword">undefined</span><span class="token punctuation">,</span> nextDeps<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword">return</span><span class="token punctuation">;</span>
+      <span class="token punctuation">}</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">}</span>
+  
+  <span class="token comment">// 创建 effect</span>
+  <span class="token keyword">const</span> effect <span class="token operator">=</span> <span class="token punctuation">{</span>
+    <span class="token literal-property property">tag</span><span class="token operator">:</span> HookPassive <span class="token operator">|</span> HookHasEffect<span class="token punctuation">,</span>
+    create<span class="token punctuation">,</span>
+    <span class="token literal-property property">destroy</span><span class="token operator">:</span> <span class="token keyword">undefined</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">deps</span><span class="token operator">:</span> nextDeps<span class="token punctuation">,</span>
+    <span class="token literal-property property">next</span><span class="token operator">:</span> <span class="token keyword">null</span><span class="token punctuation">,</span>
+  <span class="token punctuation">}</span><span class="token punctuation">;</span>
+  
+  hook<span class="token punctuation">.</span>memoizedState <span class="token operator">=</span> effect<span class="token punctuation">;</span>
+  componentEffectQueue<span class="token punctuation">.</span><span class="token function">push</span><span class="token punctuation">(</span>effect<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token comment">// 执行 effect</span>
+<span class="token keyword">function</span> <span class="token function">commitPassiveEffects</span><span class="token punctuation">(</span><span class="token parameter">finishedWork</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> effects <span class="token operator">=</span> finishedWork<span class="token punctuation">.</span>passiveEffectChain<span class="token punctuation">;</span>
+  
+  <span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token keyword">let</span> i <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span> i <span class="token operator">&lt;</span> effects<span class="token punctuation">.</span>length<span class="token punctuation">;</span> i<span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">const</span> effect <span class="token operator">=</span> effects<span class="token punctuation">[</span>i<span class="token punctuation">]</span><span class="token punctuation">;</span>
+    <span class="token keyword">const</span> destroy <span class="token operator">=</span> effect<span class="token punctuation">.</span>destroy<span class="token punctuation">;</span>
+    
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>destroy <span class="token operator">!==</span> <span class="token keyword">undefined</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token function">destroy</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    
+    <span class="token keyword">const</span> create <span class="token operator">=</span> effect<span class="token punctuation">.</span>create<span class="token punctuation">;</span>
+    effect<span class="token punctuation">.</span>destroy <span class="token operator">=</span> <span class="token function">create</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="_5-4-hooks-规则"><a href="#_5-4-hooks-规则" class="header-anchor">#</a> 5.4 Hooks 规则</h3> <ol><li><strong>只能在顶层调用</strong>：不要在循环、条件或嵌套函数中调用 Hooks</li> <li><strong>只能在 React 函数中调用</strong>：不要在普通 JavaScript 函数中调用</li></ol> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// 错误示例</span>
+<span class="token keyword">function</span> <span class="token function">BadComponent</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>condition<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">const</span> <span class="token punctuation">[</span>state<span class="token punctuation">,</span> setState<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token number">0</span><span class="token punctuation">)</span><span class="token punctuation">;</span> <span class="token comment">// ❌</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+
+<span class="token comment">// 正确示例</span>
+<span class="token keyword">function</span> <span class="token function">GoodComponent</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> <span class="token punctuation">[</span>state<span class="token punctuation">,</span> setState<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token number">0</span><span class="token punctuation">)</span><span class="token punctuation">;</span> <span class="token comment">// ✅</span>
+  
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>condition<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token comment">// 使用 state</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="_6、合成事件系统"><a href="#_6、合成事件系统" class="header-anchor">#</a> 6、合成事件系统</h2> <h3 id="_6-1-事件委托"><a href="#_6-1-事件委托" class="header-anchor">#</a> 6.1 事件委托</h3> <p>React 使用事件委托机制，所有事件都绑定到 document 上：</p> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// 事件绑定</span>
+<span class="token keyword">function</span> <span class="token function">listenToAllSupportedEvents</span><span class="token punctuation">(</span><span class="token parameter">rootContainerElement</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> allNativeEvents <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">Set</span><span class="token punctuation">(</span><span class="token punctuation">[</span>
+    <span class="token string">'abort'</span><span class="token punctuation">,</span> <span class="token string">'auxClick'</span><span class="token punctuation">,</span> <span class="token string">'cancel'</span><span class="token punctuation">,</span> <span class="token string">'canPlay'</span><span class="token punctuation">,</span>
+    <span class="token string">'click'</span><span class="token punctuation">,</span> <span class="token string">'close'</span><span class="token punctuation">,</span> <span class="token string">'contextMenu'</span><span class="token punctuation">,</span> <span class="token string">'copy'</span><span class="token punctuation">,</span>
+    <span class="token comment">// ... 更多事件</span>
+  <span class="token punctuation">]</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  
+  allNativeEvents<span class="token punctuation">.</span><span class="token function">forEach</span><span class="token punctuation">(</span><span class="token punctuation">(</span><span class="token parameter">domEventName</span><span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+    <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token operator">!</span>nonDelegatedEvents<span class="token punctuation">.</span><span class="token function">has</span><span class="token punctuation">(</span>domEventName<span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token keyword">const</span> isCapturePhaseListener <span class="token operator">=</span> <span class="token boolean">false</span><span class="token punctuation">;</span>
+      <span class="token keyword">const</span> eventSystemFlags <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span>
+      
+      <span class="token keyword">const</span> listener <span class="token operator">=</span> <span class="token function">createEventListenerWrapperWithPriority</span><span class="token punctuation">(</span>
+        rootContainerElement<span class="token punctuation">,</span>
+        domEventName<span class="token punctuation">,</span>
+        eventSystemFlags<span class="token punctuation">,</span>
+        isCapturePhaseListener
+      <span class="token punctuation">)</span><span class="token punctuation">;</span>
+      
+      <span class="token keyword">if</span> <span class="token punctuation">(</span>domEventName <span class="token operator">===</span> <span class="token string">'selectionchange'</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        document<span class="token punctuation">.</span><span class="token function">addEventListener</span><span class="token punctuation">(</span>domEventName<span class="token punctuation">,</span> listener<span class="token punctuation">)</span><span class="token punctuation">;</span>
+      <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+        <span class="token keyword">const</span> target <span class="token operator">=</span> rootContainerElement<span class="token punctuation">;</span>
+        target<span class="token punctuation">.</span><span class="token function">addEventListener</span><span class="token punctuation">(</span>domEventName<span class="token punctuation">,</span> listener<span class="token punctuation">)</span><span class="token punctuation">;</span>
+      <span class="token punctuation">}</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="_6-2-事件冒泡和捕获"><a href="#_6-2-事件冒泡和捕获" class="header-anchor">#</a> 6.2 事件冒泡和捕获</h3> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// 事件触发流程</span>
+<span class="token keyword">function</span> <span class="token function">dispatchEventForPluginEventSystem</span><span class="token punctuation">(</span>
+  <span class="token parameter">domEventName<span class="token punctuation">,</span>
+  eventSystemFlags<span class="token punctuation">,</span>
+  nativeEvent<span class="token punctuation">,</span>
+  targetInst<span class="token punctuation">,</span>
+  targetContainer</span>
+<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> ancestorInst <span class="token operator">=</span> targetInst<span class="token punctuation">;</span>
+  
+  <span class="token comment">// 1. 收集事件路径</span>
+  <span class="token keyword">const</span> events <span class="token operator">=</span> <span class="token function">accumulateTwoPhaseListeners</span><span class="token punctuation">(</span>
+    ancestorInst<span class="token punctuation">,</span>
+    domEventName<span class="token punctuation">,</span>
+    eventSystemFlags
+  <span class="token punctuation">)</span><span class="token punctuation">;</span>
+  
+  <span class="token comment">// 2. 执行捕获阶段</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>events <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token function">traverseTwoPhase</span><span class="token punctuation">(</span>targetInst<span class="token punctuation">,</span> domEventName<span class="token punctuation">,</span> events<span class="token punctuation">,</span> <span class="token boolean">false</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+  
+  <span class="token comment">// 3. 执行冒泡阶段</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>events <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token function">traverseTwoPhase</span><span class="token punctuation">(</span>targetInst<span class="token punctuation">,</span> domEventName<span class="token punctuation">,</span> events<span class="token punctuation">,</span> <span class="token boolean">true</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">function</span> <span class="token function">traverseTwoPhase</span><span class="token punctuation">(</span><span class="token parameter">inst<span class="token punctuation">,</span> eventName<span class="token punctuation">,</span> event<span class="token punctuation">,</span> propagationStopped</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> path <span class="token operator">=</span> <span class="token punctuation">[</span><span class="token punctuation">]</span><span class="token punctuation">;</span>
+  <span class="token keyword">while</span> <span class="token punctuation">(</span>inst <span class="token operator">!==</span> <span class="token keyword">null</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    path<span class="token punctuation">.</span><span class="token function">push</span><span class="token punctuation">(</span>inst<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    inst <span class="token operator">=</span> inst<span class="token punctuation">.</span>return<span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+  
+  <span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token keyword">let</span> i <span class="token operator">=</span> path<span class="token punctuation">.</span>length <span class="token operator">-</span> <span class="token number">1</span><span class="token punctuation">;</span> i <span class="token operator">&gt;=</span> <span class="token number">0</span><span class="token punctuation">;</span> i<span class="token operator">--</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">const</span> currentInst <span class="token operator">=</span> path<span class="token punctuation">[</span>i<span class="token punctuation">]</span><span class="token punctuation">;</span>
+    <span class="token keyword">const</span> listener <span class="token operator">=</span> currentInst<span class="token punctuation">[</span>eventName<span class="token punctuation">]</span><span class="token punctuation">;</span>
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>listener <span class="token operator">!==</span> <span class="token keyword">undefined</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token function">listener</span><span class="token punctuation">(</span>event<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="_7、concurrent-mode"><a href="#_7、concurrent-mode" class="header-anchor">#</a> 7、Concurrent Mode</h2> <h3 id="_7-1-并发渲染"><a href="#_7-1-并发渲染" class="header-anchor">#</a> 7.1 并发渲染</h3> <p>Concurrent Mode 允许 React 准备多个版本的 UI：</p> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// 启用并发模式</span>
+<span class="token keyword">const</span> root <span class="token operator">=</span> <span class="token function">createRoot</span><span class="token punctuation">(</span>document<span class="token punctuation">.</span><span class="token function">getElementById</span><span class="token punctuation">(</span><span class="token string">'root'</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+root<span class="token punctuation">.</span><span class="token function">render</span><span class="token punctuation">(</span><span class="token operator">&lt;</span>App <span class="token operator">/</span><span class="token operator">&gt;</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 使用 startTransition 标记低优先级更新</span>
+<span class="token keyword">function</span> <span class="token function">handleClick</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token function">startTransition</span><span class="token punctuation">(</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+    <span class="token function">setSearchQuery</span><span class="token punctuation">(</span>input<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="_7-2-suspense"><a href="#_7-2-suspense" class="header-anchor">#</a> 7.2 Suspense</h3> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// Suspense 组件实现</span>
+<span class="token keyword">function</span> <span class="token function">Suspense</span><span class="token punctuation">(</span><span class="token parameter">props</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> fallback <span class="token operator">=</span> props<span class="token punctuation">.</span>fallback<span class="token punctuation">;</span>
+  <span class="token keyword">const</span> children <span class="token operator">=</span> props<span class="token punctuation">.</span>children<span class="token punctuation">;</span>
+  
+  <span class="token keyword">try</span> <span class="token punctuation">{</span>
+    <span class="token keyword">return</span> children<span class="token punctuation">;</span>
+  <span class="token punctuation">}</span> <span class="token keyword">catch</span> <span class="token punctuation">(</span>thenable<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token function">isThenable</span><span class="token punctuation">(</span>thenable<span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+      <span class="token comment">// 挂起渲染</span>
+      <span class="token keyword">throw</span> thenable<span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+    <span class="token keyword">throw</span> thenable<span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+
+<span class="token comment">// 使用 Suspense</span>
+<span class="token keyword">function</span> <span class="token function">App</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">return</span> <span class="token punctuation">(</span>
+    <span class="token operator">&lt;</span>Suspense fallback<span class="token operator">=</span><span class="token punctuation">{</span><span class="token operator">&lt;</span>Loading <span class="token operator">/</span><span class="token operator">&gt;</span><span class="token punctuation">}</span><span class="token operator">&gt;</span>
+      <span class="token operator">&lt;</span>DataComponent <span class="token operator">/</span><span class="token operator">&gt;</span>
+    <span class="token operator">&lt;</span><span class="token operator">/</span>Suspense<span class="token operator">&gt;</span>
+  <span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="_8、react-18-新特性"><a href="#_8、react-18-新特性" class="header-anchor">#</a> 8、React 18 新特性</h2> <h3 id="_8-1-自动批处理"><a href="#_8-1-自动批处理" class="header-anchor">#</a> 8.1 自动批处理</h3> <div class="language-js extra-class"><pre class="language-js"><code><span class="token comment">// React 17</span>
+<span class="token keyword">function</span> <span class="token function">handleClick</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token function">setCount</span><span class="token punctuation">(</span><span class="token parameter">c</span> <span class="token operator">=&gt;</span> c <span class="token operator">+</span> <span class="token number">1</span><span class="token punctuation">)</span><span class="token punctuation">;</span> <span class="token comment">// 不会批处理</span>
+  <span class="token function">setFlag</span><span class="token punctuation">(</span><span class="token parameter">f</span> <span class="token operator">=&gt;</span> <span class="token operator">!</span>f<span class="token punctuation">)</span><span class="token punctuation">;</span>  <span class="token comment">// 不会批处理</span>
+<span class="token punctuation">}</span>
+
+<span class="token comment">// React 18</span>
+<span class="token keyword">function</span> <span class="token function">handleClick</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token function">setCount</span><span class="token punctuation">(</span><span class="token parameter">c</span> <span class="token operator">=&gt;</span> c <span class="token operator">+</span> <span class="token number">1</span><span class="token punctuation">)</span><span class="token punctuation">;</span> <span class="token comment">// 自动批处理</span>
+  <span class="token function">setFlag</span><span class="token punctuation">(</span><span class="token parameter">f</span> <span class="token operator">=&gt;</span> <span class="token operator">!</span>f<span class="token punctuation">)</span><span class="token punctuation">;</span>  <span class="token comment">// 自动批处理</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="_8-2-usetransition"><a href="#_8-2-usetransition" class="header-anchor">#</a> 8.2 useTransition</h3> <div class="language-js extra-class"><pre class="language-js"><code><span class="token keyword">function</span> <span class="token function">useTransition</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> <span class="token punctuation">[</span>isPending<span class="token punctuation">,</span> startTransition<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span><span class="token boolean">false</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  
+  <span class="token keyword">const</span> <span class="token function-variable function">transition</span> <span class="token operator">=</span> <span class="token punctuation">(</span><span class="token parameter">callback</span><span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+    <span class="token function">startTransition</span><span class="token punctuation">(</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+      <span class="token keyword">const</span> previousPriority <span class="token operator">=</span> <span class="token function">getCurrentPriority</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+      <span class="token function">setCurrentPriority</span><span class="token punctuation">(</span>TransitionPriority<span class="token punctuation">)</span><span class="token punctuation">;</span>
+      
+      <span class="token keyword">try</span> <span class="token punctuation">{</span>
+        <span class="token function">callback</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+      <span class="token punctuation">}</span> <span class="token keyword">finally</span> <span class="token punctuation">{</span>
+        <span class="token function">setCurrentPriority</span><span class="token punctuation">(</span>previousPriority<span class="token punctuation">)</span><span class="token punctuation">;</span>
+      <span class="token punctuation">}</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span><span class="token punctuation">;</span>
+  
+  <span class="token keyword">return</span> <span class="token punctuation">[</span>isPending<span class="token punctuation">,</span> transition<span class="token punctuation">]</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="_8-3-usedeferredvalue"><a href="#_8-3-usedeferredvalue" class="header-anchor">#</a> 8.3 useDeferredValue</h3> <div class="language-js extra-class"><pre class="language-js"><code><span class="token keyword">function</span> <span class="token function">useDeferredValue</span><span class="token punctuation">(</span><span class="token parameter">value</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">const</span> <span class="token punctuation">[</span>deferredValue<span class="token punctuation">,</span> setDeferredValue<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token function">useState</span><span class="token punctuation">(</span>value<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  
+  <span class="token function">useEffect</span><span class="token punctuation">(</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+    <span class="token keyword">const</span> timeoutId <span class="token operator">=</span> <span class="token function">setTimeout</span><span class="token punctuation">(</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+      <span class="token function">setDeferredValue</span><span class="token punctuation">(</span>value<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">,</span> <span class="token number">0</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    
+    <span class="token keyword">return</span> <span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token function">clearTimeout</span><span class="token punctuation">(</span>timeoutId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span><span class="token punctuation">,</span> <span class="token punctuation">[</span>value<span class="token punctuation">]</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+  
+  <span class="token keyword">return</span> deferredValue<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="_9、总结"><a href="#_9、总结" class="header-anchor">#</a> 9、总结</h2> <p>React 源码的核心思想：</p> <ol><li><strong>Fiber 架构</strong>：将渲染工作分解为可中断的小单元</li> <li><strong>时间切片</strong>：利用调度器实现任务的优先级管理</li> <li><strong>双缓存</strong>：使用 current 和 workInProgress 两棵树优化更新</li> <li><strong>Diff 算法</strong>：基于三个假设的高效比较算法</li> <li><strong>Hooks 系统</strong>：在函数组件中引入状态和副作用</li> <li><strong>合成事件</strong>：统一跨浏览器的事件处理</li> <li><strong>并发模式</strong>：支持多个版本的 UI 同时准备</li></ol> <blockquote><p>理解 React 源码有助于我们更好地使用 React，优化应用性能，并在遇到问题时能够快速定位和解决。</p></blockquote></div> <footer class="page-edit"><!----> <!----></footer> <div class="page-nav"><p class="inner"><span class="prev">
+      ←
+      <a href="/hlsBlog/sourceCode/Vuex.html" class="prev">
+        三、Vuex
+      </a></span> <!----></p></div> </main></div><div class="global-ui"></div></div>
+    <script src="/hlsBlog/assets/js/app.5d8db86f.js" defer></script><script src="/hlsBlog/assets/js/2.df027c1d.js" defer></script><script src="/hlsBlog/assets/js/1.a043f648.js" defer></script><script src="/hlsBlog/assets/js/66.6343d555.js" defer></script>
+  </body>
+</html>

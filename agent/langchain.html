@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>LangChain | hlsBlog</title>
+    <meta name="generator" content="VuePress 1.9.10">
+    <link rel="icon" href="/hlsBlog/logo2.png">
+    <meta name="description" content="不积硅步无以至千里">
+    
+    <link rel="preload" href="/hlsBlog/assets/css/0.styles.100cf468.css" as="style"><link rel="preload" href="/hlsBlog/assets/js/app.5d8db86f.js" as="script"><link rel="preload" href="/hlsBlog/assets/js/2.df027c1d.js" as="script"><link rel="preload" href="/hlsBlog/assets/js/1.a043f648.js" as="script"><link rel="preload" href="/hlsBlog/assets/js/48.ead0cb42.js" as="script"><link rel="prefetch" href="/hlsBlog/assets/js/10.a3d9b703.js"><link rel="prefetch" href="/hlsBlog/assets/js/11.98342e36.js"><link rel="prefetch" href="/hlsBlog/assets/js/12.266dfd6f.js"><link rel="prefetch" href="/hlsBlog/assets/js/13.18ca1f6a.js"><link rel="prefetch" href="/hlsBlog/assets/js/14.cde5f31f.js"><link rel="prefetch" href="/hlsBlog/assets/js/15.9b0bc463.js"><link rel="prefetch" href="/hlsBlog/assets/js/16.83db02e9.js"><link rel="prefetch" href="/hlsBlog/assets/js/17.1a5d9c36.js"><link rel="prefetch" href="/hlsBlog/assets/js/18.297634e9.js"><link rel="prefetch" href="/hlsBlog/assets/js/19.9f45ee24.js"><link rel="prefetch" href="/hlsBlog/assets/js/20.9e1d6e3d.js"><link rel="prefetch" href="/hlsBlog/assets/js/21.ec2426e4.js"><link rel="prefetch" href="/hlsBlog/assets/js/22.a6caf6f6.js"><link rel="prefetch" href="/hlsBlog/assets/js/23.0209feb0.js"><link rel="prefetch" href="/hlsBlog/assets/js/24.9f1dd2c9.js"><link rel="prefetch" href="/hlsBlog/assets/js/25.cf7a9a9d.js"><link rel="prefetch" href="/hlsBlog/assets/js/26.4d0e3af7.js"><link rel="prefetch" href="/hlsBlog/assets/js/27.6387535e.js"><link rel="prefetch" href="/hlsBlog/assets/js/28.3120dd59.js"><link rel="prefetch" href="/hlsBlog/assets/js/29.03879f0d.js"><link rel="prefetch" href="/hlsBlog/assets/js/3.ee0f16e7.js"><link rel="prefetch" href="/hlsBlog/assets/js/30.8f240158.js"><link rel="prefetch" href="/hlsBlog/assets/js/31.b3d21a37.js"><link rel="prefetch" href="/hlsBlog/assets/js/32.6b8c18f3.js"><link rel="prefetch" href="/hlsBlog/assets/js/33.3d4f8e48.js"><link rel="prefetch" href="/hlsBlog/assets/js/34.1834c40e.js"><link rel="prefetch" href="/hlsBlog/assets/js/35.55ef5acb.js"><link rel="prefetch" href="/hlsBlog/assets/js/36.610f9057.js"><link rel="prefetch" href="/hlsBlog/assets/js/37.93341cc9.js"><link rel="prefetch" href="/hlsBlog/assets/js/38.00ec6b53.js"><link rel="prefetch" href="/hlsBlog/assets/js/39.68c864bb.js"><link rel="prefetch" href="/hlsBlog/assets/js/4.824b3137.js"><link rel="prefetch" href="/hlsBlog/assets/js/40.e063f81f.js"><link rel="prefetch" href="/hlsBlog/assets/js/41.9b3c9838.js"><link rel="prefetch" href="/hlsBlog/assets/js/42.15df2bd3.js"><link rel="prefetch" href="/hlsBlog/assets/js/43.3c58a688.js"><link rel="prefetch" href="/hlsBlog/assets/js/44.ad997337.js"><link rel="prefetch" href="/hlsBlog/assets/js/45.51ca2883.js"><link rel="prefetch" href="/hlsBlog/assets/js/46.200e847a.js"><link rel="prefetch" href="/hlsBlog/assets/js/47.e1256604.js"><link rel="prefetch" href="/hlsBlog/assets/js/49.53a1b1f6.js"><link rel="prefetch" href="/hlsBlog/assets/js/5.232742d8.js"><link rel="prefetch" href="/hlsBlog/assets/js/50.3693c658.js"><link rel="prefetch" href="/hlsBlog/assets/js/51.6e02de06.js"><link rel="prefetch" href="/hlsBlog/assets/js/52.7e220eb9.js"><link rel="prefetch" href="/hlsBlog/assets/js/53.0384c672.js"><link rel="prefetch" href="/hlsBlog/assets/js/54.d2910057.js"><link rel="prefetch" href="/hlsBlog/assets/js/55.33db0965.js"><link rel="prefetch" href="/hlsBlog/assets/js/56.15c9c932.js"><link rel="prefetch" href="/hlsBlog/assets/js/57.6ebacecd.js"><link rel="prefetch" href="/hlsBlog/assets/js/58.bdb12501.js"><link rel="prefetch" href="/hlsBlog/assets/js/59.1cc6a6d1.js"><link rel="prefetch" href="/hlsBlog/assets/js/6.2938a40f.js"><link rel="prefetch" href="/hlsBlog/assets/js/60.7f9eb459.js"><link rel="prefetch" href="/hlsBlog/assets/js/61.d632be0f.js"><link rel="prefetch" href="/hlsBlog/assets/js/62.1cb3fb51.js"><link rel="prefetch" href="/hlsBlog/assets/js/63.167c0b6e.js"><link rel="prefetch" href="/hlsBlog/assets/js/64.6ab7323a.js"><link rel="prefetch" href="/hlsBlog/assets/js/65.83835134.js"><link rel="prefetch" href="/hlsBlog/assets/js/66.6343d555.js"><link rel="prefetch" href="/hlsBlog/assets/js/67.650936e3.js"><link rel="prefetch" href="/hlsBlog/assets/js/68.3e378008.js"><link rel="prefetch" href="/hlsBlog/assets/js/69.20193198.js"><link rel="prefetch" href="/hlsBlog/assets/js/7.6eb1ef29.js"><link rel="prefetch" href="/hlsBlog/assets/js/vendors~docsearch.5f0b998f.js">
+    <link rel="stylesheet" href="/hlsBlog/assets/css/0.styles.100cf468.css">
+  </head>
+  <body>
+    <div id="app" data-server-rendered="true"><div class="theme-container"><header class="navbar"><div class="sidebar-button"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 448 512" class="icon"><path fill="currentColor" d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"></path></svg></div> <a href="/hlsBlog/" class="home-link router-link-active"><!----> <span class="site-name">hlsBlog</span></a> <div class="links"><div class="search-box"><input aria-label="Search" autocomplete="off" spellcheck="false" value=""> <!----></div> <nav class="nav-links can-hide"><div class="nav-item"><a href="/hlsBlog/bagu/" class="nav-link">
+  八股文合集
+</a></div><div class="nav-item"><a href="/hlsBlog/engineering/" class="nav-link">
+  前端工程化
+</a></div><div class="nav-item"><a href="/hlsBlog/sourceCode/" class="nav-link">
+  源码系列
+</a></div><div class="nav-item"><a href="/hlsBlog/base/" class="nav-link">
+  前端基础
+</a></div><div class="nav-item"><a href="/hlsBlog/agent/" class="nav-link router-link-active">
+  agent
+</a></div><div class="nav-item"><a href="/hlsBlog/vue/" class="nav-link">
+  Vue
+</a></div><div class="nav-item"><a href="/hlsBlog/backEnd/" class="nav-link">
+  后端
+</a></div><div class="nav-item"><a href="/hlsBlog/data/" class="nav-link">
+  数据结构与算法
+</a></div><div class="nav-item"><a href="/hlsBlog/openSource/" class="nav-link">
+  开源&amp;文章
+</a></div> <!----></nav></div></header> <div class="sidebar-mask"></div> <aside class="sidebar"><nav class="nav-links"><div class="nav-item"><a href="/hlsBlog/bagu/" class="nav-link">
+  八股文合集
+</a></div><div class="nav-item"><a href="/hlsBlog/engineering/" class="nav-link">
+  前端工程化
+</a></div><div class="nav-item"><a href="/hlsBlog/sourceCode/" class="nav-link">
+  源码系列
+</a></div><div class="nav-item"><a href="/hlsBlog/base/" class="nav-link">
+  前端基础
+</a></div><div class="nav-item"><a href="/hlsBlog/agent/" class="nav-link router-link-active">
+  agent
+</a></div><div class="nav-item"><a href="/hlsBlog/vue/" class="nav-link">
+  Vue
+</a></div><div class="nav-item"><a href="/hlsBlog/backEnd/" class="nav-link">
+  后端
+</a></div><div class="nav-item"><a href="/hlsBlog/data/" class="nav-link">
+  数据结构与算法
+</a></div><div class="nav-item"><a href="/hlsBlog/openSource/" class="nav-link">
+  开源&amp;文章
+</a></div> <!----></nav>  <ul class="sidebar-links"><li><a href="/hlsBlog/agent/" aria-current="page" class="sidebar-link">Agent开发简介</a></li><li><a href="/hlsBlog/agent/langchain.html" aria-current="page" class="active sidebar-link">LangChain</a><ul class="sidebar-sub-headers"><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#一、langchain-是什么" class="sidebar-link">一、LangChain 是什么？</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#二、langchain-生态系统的包结构" class="sidebar-link">二、LangChain 生态系统的包结构</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#三、各个包的详细说明" class="sidebar-link">三、各个包的详细说明</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#四、langchain-与-langgraph-的关系" class="sidebar-link">四、LangChain 与 LangGraph 的关系</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#五、实际项目中的依赖关系" class="sidebar-link">五、实际项目中的依赖关系</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#六、项目实践场景" class="sidebar-link">六、项目实践场景</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#七、典型使用场景示例" class="sidebar-link">七、典型使用场景示例</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#八、总结对比" class="sidebar-link">八、总结对比</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#九、为什么要模块化" class="sidebar-link">九、为什么要模块化？</a></li><li class="sidebar-sub-header"><a href="/hlsBlog/agent/langchain.html#十、为什么选择langchain" class="sidebar-link">十、为什么选择LangChain</a></li></ul></li><li><a href="/hlsBlog/agent/langchain-nextjs-template.html" class="sidebar-link">langchain-nextjs-template模板</a></li></ul> </aside> <main class="page"> <div class="theme-default-content content__default"><h1 id="langchain"><a href="#langchain" class="header-anchor">#</a> LangChain</h1> <h2 id="一、langchain-是什么"><a href="#一、langchain-是什么" class="header-anchor">#</a> 一、LangChain 是什么？</h2> <p>LangChain 是一个用于开发由大语言模型（LLM）驱动的应用程序的框架。它的核心目标是：</p> <ul><li><strong>简化 LLM 应用开发</strong>：提供标准化的接口和工具</li> <li><strong>连接外部数据源</strong>：让 LLM 能够访问实时数据、数据库、API 等</li> <li><strong>构建复杂应用</strong>：通过组合不同的组件构建智能应用</li></ul> <h3 id="主要功能"><a href="#主要功能" class="header-anchor">#</a> 主要功能</h3> <ul><li><strong>Prompt 管理</strong>：模板化和优化提示词</li> <li><strong>检索增强生成（RAG）</strong>：结合向量数据库实现知识问答</li> <li><strong>链式调用（Chains）</strong>：将多个 LLM 调用串联起来</li> <li><strong>记忆（Memory）</strong>：管理对话历史和上下文</li> <li><strong>工具调用（Tools）</strong>：让 LLM 能够调用外部工具和 API</li> <li><strong>Agent</strong>：构建能够自主决策和执行任务的智能体</li> <li><strong>文档加载和处理</strong>：加载、分割、向量化文档</li></ul> <h2 id="二、langchain-生态系统的包结构"><a href="#二、langchain-生态系统的包结构" class="header-anchor">#</a> 二、LangChain 生态系统的包结构</h2> <p>LangChain 采用<strong>模块化设计</strong>，拆分成多个独立的包：</p> <div class="language- extra-class"><pre class="language-text"><code>LangChain 生态系统
+├── @langchain/core          # 核心抽象和接口
+├── @langchain/openai         # OpenAI 集成
+├── @langchain/anthropic      # Anthropic (Claude) 集成
+├── @langchain/google-genai   # Google Gemini 集成
+├── @langchain/community      # 社区贡献的集成
+├── @langchain/langgraph      # 图编排框架
+├── langchain                 # 主包（包含常用功能）
+└── ... 其他集成包
+</code></pre></div><h2 id="三、各个包的详细说明"><a href="#三、各个包的详细说明" class="header-anchor">#</a> 三、各个包的详细说明</h2> <h3 id="📦-langchain-core-核心抽象层"><a href="#📦-langchain-core-核心抽象层" class="header-anchor">#</a> 📦 @langchain/core - 核心抽象层</h3> <p><strong>作用</strong>：定义 LangChain 生态系统的<strong>基础接口和抽象类</strong>，是所有其他包的基础。</p> <p><strong>主要内容</strong>：</p> <div class="language-javascript extra-class"><pre class="language-javascript"><code><span class="token comment">// 1. 语言模型接口</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> BaseLanguageModel <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/language_models/base'</span><span class="token punctuation">;</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> BaseChatModel <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/language_models/chat_models'</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 2. 消息类型</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span>
+  HumanMessage<span class="token punctuation">,</span>      <span class="token comment">// 用户消息</span>
+  AIMessage<span class="token punctuation">,</span>         <span class="token comment">// AI 回复</span>
+  SystemMessage<span class="token punctuation">,</span>     <span class="token comment">// 系统提示</span>
+  FunctionMessage<span class="token punctuation">,</span>   <span class="token comment">// 函数调用结果</span>
+<span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/messages'</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 3. Prompt 模板</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> PromptTemplate <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/prompts'</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 4. 输出解析器</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> BaseOutputParser <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/output_parsers'</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 5. Runnable 接口（可执行对象）</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> Runnable <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/runnables'</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 6. 工具接口</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> BaseTool <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/tools'</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 7. 文档和向量存储接口</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> Document <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/documents'</span><span class="token punctuation">;</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> VectorStore <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/vectorstores'</span><span class="token punctuation">;</span>
+</code></pre></div><p><strong>为什么需要 @langchain/core？</strong></p> <ul><li><strong>统一接口</strong>：不同的 LLM 提供商（OpenAI、Anthropic、Google）都实现相同的接口</li> <li><strong>类型安全</strong>：提供 TypeScript 类型定义</li> <li><strong>解耦依赖</strong>：核心逻辑不依赖具体的 LLM 实现</li> <li><strong>减小包体积</strong>：只安装需要的集成包</li></ul> <h3 id="📦-langchain-openai-openai-集成"><a href="#📦-langchain-openai-openai-集成" class="header-anchor">#</a> 📦 @langchain/openai - OpenAI 集成</h3> <p><strong>作用</strong>：提供 OpenAI 模型（GPT-3.5、GPT-4、DALL-E、Whisper 等）的具体实现。</p> <p><strong>主要内容</strong>：</p> <div class="language-javascript extra-class"><pre class="language-javascript"><code><span class="token comment">// 1. Chat 模型（GPT-3.5-turbo, GPT-4 等）</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> ChatOpenAI <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/openai'</span><span class="token punctuation">;</span>
+
+<span class="token keyword">const</span> chatModel <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">ChatOpenAI</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
+  <span class="token literal-property property">modelName</span><span class="token operator">:</span> <span class="token string">'gpt-4'</span><span class="token punctuation">,</span>
+  <span class="token literal-property property">temperature</span><span class="token operator">:</span> <span class="token number">0.7</span><span class="token punctuation">,</span>
+  <span class="token literal-property property">openAIApiKey</span><span class="token operator">:</span> <span class="token string">'your-api-key'</span><span class="token punctuation">,</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 2. 文本补全模型（GPT-3 等）</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> OpenAI <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/openai'</span><span class="token punctuation">;</span>
+
+<span class="token keyword">const</span> llm <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">OpenAI</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
+  <span class="token literal-property property">modelName</span><span class="token operator">:</span> <span class="token string">'gpt-3.5-turbo-instruct'</span><span class="token punctuation">,</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 3. Embeddings（文本向量化）</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> OpenAIEmbeddings <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/openai'</span><span class="token punctuation">;</span>
+
+<span class="token keyword">const</span> embeddings <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">OpenAIEmbeddings</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
+  <span class="token literal-property property">modelName</span><span class="token operator">:</span> <span class="token string">'text-embedding-ada-002'</span><span class="token punctuation">,</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 4. 使用示例</span>
+<span class="token keyword">const</span> response <span class="token operator">=</span> <span class="token keyword">await</span> chatModel<span class="token punctuation">.</span><span class="token function">invoke</span><span class="token punctuation">(</span><span class="token punctuation">[</span>
+  <span class="token punctuation">{</span> <span class="token literal-property property">role</span><span class="token operator">:</span> <span class="token string">'system'</span><span class="token punctuation">,</span> <span class="token literal-property property">content</span><span class="token operator">:</span> <span class="token string">'你是一个helpful的助手'</span> <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token punctuation">{</span> <span class="token literal-property property">role</span><span class="token operator">:</span> <span class="token string">'user'</span><span class="token punctuation">,</span> <span class="token literal-property property">content</span><span class="token operator">:</span> <span class="token string">'什么是 LangChain？'</span> <span class="token punctuation">}</span><span class="token punctuation">,</span>
+<span class="token punctuation">]</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+console<span class="token punctuation">.</span><span class="token function">log</span><span class="token punctuation">(</span>response<span class="token punctuation">.</span>content<span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre></div><p><strong>包含的功能</strong>：</p> <ul><li><strong>Chat Models</strong>：对话模型（GPT-4、GPT-3.5-turbo）</li> <li><strong>LLMs</strong>：文本补全模型</li> <li><strong>Embeddings</strong>：文本向量化（用于 RAG）</li> <li><strong>Function Calling</strong>：函数调用支持</li> <li><strong>Streaming</strong>：流式输出支持</li> <li><strong>Token 计算</strong>：Token 使用量统计</li></ul> <h3 id="📦-langchain-langgraph-图编排框架"><a href="#📦-langchain-langgraph-图编排框架" class="header-anchor">#</a> 📦 @langchain/langgraph - 图编排框架</h3> <p><strong>作用</strong>：基于图的 Agent 编排框架，用于构建复杂的、有状态的 AI 应用。</p> <p><strong>主要内容</strong>：</p> <div class="language-javascript extra-class"><pre class="language-javascript"><code><span class="token keyword">import</span> <span class="token punctuation">{</span>
+  StateGraph<span class="token punctuation">,</span>           <span class="token comment">// 状态图</span>
+  Annotation<span class="token punctuation">,</span>           <span class="token comment">// 状态定义</span>
+  <span class="token constant">START</span><span class="token punctuation">,</span>                <span class="token comment">// 起点</span>
+  <span class="token constant">END</span><span class="token punctuation">,</span>                  <span class="token comment">// 终点</span>
+<span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/langgraph'</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 定义状态</span>
+<span class="token keyword">const</span> MyState <span class="token operator">=</span> Annotation<span class="token punctuation">.</span><span class="token function">Root</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
+  <span class="token literal-property property">messages</span><span class="token operator">:</span> Annotation<span class="token operator">&lt;</span>string<span class="token punctuation">[</span><span class="token punctuation">]</span><span class="token operator">&gt;</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
+    <span class="token function-variable function">reducer</span><span class="token operator">:</span> <span class="token punctuation">(</span><span class="token parameter">prev<span class="token punctuation">,</span> next</span><span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">[</span><span class="token operator">...</span>prev<span class="token punctuation">,</span> <span class="token operator">...</span>next<span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 创建图</span>
+<span class="token keyword">const</span> graph <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">StateGraph</span><span class="token punctuation">(</span>MyState<span class="token punctuation">)</span><span class="token punctuation">;</span>
+graph<span class="token punctuation">.</span><span class="token function">addNode</span><span class="token punctuation">(</span><span class="token string">'node1'</span><span class="token punctuation">,</span> node1Function<span class="token punctuation">)</span><span class="token punctuation">;</span>
+graph<span class="token punctuation">.</span><span class="token function">addNode</span><span class="token punctuation">(</span><span class="token string">'node2'</span><span class="token punctuation">,</span> node2Function<span class="token punctuation">)</span><span class="token punctuation">;</span>
+graph<span class="token punctuation">.</span><span class="token function">addEdge</span><span class="token punctuation">(</span><span class="token constant">START</span><span class="token punctuation">,</span> <span class="token string">'node1'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+graph<span class="token punctuation">.</span><span class="token function">addEdge</span><span class="token punctuation">(</span><span class="token string">'node1'</span><span class="token punctuation">,</span> <span class="token string">'node2'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+graph<span class="token punctuation">.</span><span class="token function">addEdge</span><span class="token punctuation">(</span><span class="token string">'node2'</span><span class="token punctuation">,</span> <span class="token constant">END</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token keyword">const</span> workflow <span class="token operator">=</span> graph<span class="token punctuation">.</span><span class="token function">compile</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre></div><p><strong>核心特性</strong>：</p> <ul><li><strong>有状态工作流</strong>：状态在节点间流转</li> <li><strong>条件路由</strong>：根据状态动态选择路径</li> <li><strong>循环支持</strong>：支持有环图</li> <li><strong>并行执行</strong>：独立节点可并行</li> <li><strong>流式输出</strong>：支持实时输出</li></ul> <h2 id="四、langchain-与-langgraph-的关系"><a href="#四、langchain-与-langgraph-的关系" class="header-anchor">#</a> 四、LangChain 与 LangGraph 的关系</h2> <div class="language- extra-class"><pre class="language-text"><code>┌─────────────────────────────────────────────────┐
+│            LangChain 生态系统                    │
+│                                                 │
+│  ┌──────────────┐      ┌──────────────┐       │
+│  │  LangChain   │      │  LangGraph   │       │
+│  │              │      │              │       │
+│  │ • Chains     │      │ • StateGraph │       │
+│  │ • Agents     │      │ • Workflows  │       │
+│  │ • Memory     │      │ • 复杂编排    │       │
+│  │ • Tools      │      │              │       │
+│  └──────────────┘      └──────────────┘       │
+│         │                      │               │
+│         └──────────┬───────────┘               │
+│                    │                           │
+│         ┌──────────▼──────────┐                │
+│         │   @langchain/core   │                │
+│         │   (核心抽象层)        │                │
+│         └─────────────────────┘                │
+│                    │                           │
+│         ┌──────────▼──────────┐                │
+│         │  LLM 集成包          │                │
+│         │ • @langchain/openai │                │
+│         │ • @langchain/anthropic│              │
+│         │ • 其他集成            │                │
+│         └─────────────────────┘                │
+└─────────────────────────────────────────────────┘
+</code></pre></div><p><strong>关系说明</strong>：</p> <ul><li>LangGraph 是 LangChain 生态的一部分，但是独立的包</li> <li>LangChain 提供基础的 Chain、Agent、Tool 等功能</li> <li>LangGraph 提供更高级的图编排能力，适合复杂场景</li> <li>两者都依赖 @langchain/core 的核心抽象</li> <li>可以在 LangGraph 的节点中使用 LangChain 的功能</li></ul> <h2 id="五、实际项目中的依赖关系"><a href="#五、实际项目中的依赖关系" class="header-anchor">#</a> 五、实际项目中的依赖关系</h2> <p>实际项目中的依赖：</p> <div class="language-json extra-class"><pre class="language-json"><code><span class="token punctuation">{</span>
+  <span class="token property">&quot;@langchain/core&quot;</span><span class="token operator">:</span> <span class="token string">&quot;^1.1.8&quot;</span><span class="token punctuation">,</span>        <span class="token comment">// 核心抽象层</span>
+  <span class="token property">&quot;@langchain/langgraph&quot;</span><span class="token operator">:</span> <span class="token string">&quot;^1.0.7&quot;</span><span class="token punctuation">,</span>  <span class="token comment">// 图编排框架</span>
+  <span class="token property">&quot;@langchain/openai&quot;</span><span class="token operator">:</span> <span class="token string">&quot;^1.2.0&quot;</span>      <span class="token comment">// OpenAI 集成</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="六、项目实践场景"><a href="#六、项目实践场景" class="header-anchor">#</a> 六、项目实践场景</h2> <h3 id="langchain-core"><a href="#langchain-core" class="header-anchor">#</a> @langchain/core</h3> <ul><li>提供基础类型定义（如 BaseMessage、Document 等）</li> <li>提供 Runnable 接口（用于链式调用）</li> <li>作为其他两个包的依赖</li></ul> <h3 id="langchain-langgraph"><a href="#langchain-langgraph" class="header-anchor">#</a> @langchain/langgraph</h3> <ul><li><strong>Hub Agent 工作流编排</strong>：使用 StateGraph 构建意图识别 → 路由 → Sub Agent 的流程</li> <li><strong>Sub Agent 工作流</strong>：每个 Sub Agent 内部也使用 StateGraph 管理自己的执行流程</li> <li><strong>状态管理</strong>：使用 Annotation 定义和管理 Agent 状态</li></ul> <h3 id="langchain-openai"><a href="#langchain-openai" class="header-anchor">#</a> @langchain/openai</h3> <ul><li><strong>LLM 调用</strong>：如果需要调用 GPT-4 进行意图识别或内容生成</li> <li><strong>Embeddings</strong>：如果需要实现 RAG（检索增强生成）</li> <li><strong>Function Calling</strong>：让 LLM 能够调用工具</li></ul> <h2 id="七、典型使用场景示例"><a href="#七、典型使用场景示例" class="header-anchor">#</a> 七、典型使用场景示例</h2> <h3 id="场景-1-在-langgraph-节点中使用-openai"><a href="#场景-1-在-langgraph-节点中使用-openai" class="header-anchor">#</a> 场景 1：在 LangGraph 节点中使用 OpenAI</h3> <div class="language-javascript extra-class"><pre class="language-javascript"><code><span class="token keyword">import</span> <span class="token punctuation">{</span> ChatOpenAI <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/openai'</span><span class="token punctuation">;</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> StateGraph <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/langgraph'</span><span class="token punctuation">;</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> HumanMessage <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/messages'</span><span class="token punctuation">;</span>
+
+<span class="token keyword">const</span> llm <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">ChatOpenAI</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
+  <span class="token literal-property property">modelName</span><span class="token operator">:</span> <span class="token string">'gpt-4'</span><span class="token punctuation">,</span>
+  <span class="token literal-property property">temperature</span><span class="token operator">:</span> <span class="token number">0</span><span class="token punctuation">,</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token keyword">async</span> <span class="token keyword">function</span> <span class="token function">llmNode</span><span class="token punctuation">(</span><span class="token parameter"><span class="token literal-property property">state</span><span class="token operator">:</span> <span class="token keyword">typeof</span> MyState<span class="token punctuation">.</span>State</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token comment">// 在 LangGraph 节点中调用 OpenAI</span>
+  <span class="token keyword">const</span> response <span class="token operator">=</span> <span class="token keyword">await</span> llm<span class="token punctuation">.</span><span class="token function">invoke</span><span class="token punctuation">(</span><span class="token punctuation">[</span>
+    <span class="token keyword">new</span> <span class="token class-name">HumanMessage</span><span class="token punctuation">(</span>state<span class="token punctuation">.</span>query<span class="token punctuation">)</span><span class="token punctuation">,</span>
+  <span class="token punctuation">]</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+  <span class="token keyword">return</span> <span class="token punctuation">{</span>
+    <span class="token literal-property property">output</span><span class="token operator">:</span> response<span class="token punctuation">.</span>content<span class="token punctuation">,</span>
+  <span class="token punctuation">}</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword">const</span> graph <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">StateGraph</span><span class="token punctuation">(</span>MyState<span class="token punctuation">)</span><span class="token punctuation">;</span>
+graph<span class="token punctuation">.</span><span class="token function">addNode</span><span class="token punctuation">(</span><span class="token string">'llm_call'</span><span class="token punctuation">,</span> llmNode<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token comment">// ...</span>
+</code></pre></div><h3 id="场景-2-使用-langchain-的-chain-功能"><a href="#场景-2-使用-langchain-的-chain-功能" class="header-anchor">#</a> 场景 2：使用 LangChain 的 Chain 功能</h3> <div class="language-javascript extra-class"><pre class="language-javascript"><code><span class="token keyword">import</span> <span class="token punctuation">{</span> ChatOpenAI <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/openai'</span><span class="token punctuation">;</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> PromptTemplate <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/prompts'</span><span class="token punctuation">;</span>
+<span class="token keyword">import</span> <span class="token punctuation">{</span> StringOutputParser <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'@langchain/core/output_parsers'</span><span class="token punctuation">;</span>
+
+<span class="token keyword">const</span> prompt <span class="token operator">=</span> PromptTemplate<span class="token punctuation">.</span><span class="token function">fromTemplate</span><span class="token punctuation">(</span>
+  <span class="token string">'你是一个{role}，请回答：{question}'</span>
+<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token keyword">const</span> llm <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">ChatOpenAI</span><span class="token punctuation">(</span><span class="token punctuation">{</span> <span class="token literal-property property">modelName</span><span class="token operator">:</span> <span class="token string">'gpt-4'</span> <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token keyword">const</span> parser <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">StringOutputParser</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 链式调用</span>
+<span class="token keyword">const</span> chain <span class="token operator">=</span> prompt<span class="token punctuation">.</span><span class="token function">pipe</span><span class="token punctuation">(</span>llm<span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">pipe</span><span class="token punctuation">(</span>parser<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token keyword">const</span> result <span class="token operator">=</span> <span class="token keyword">await</span> chain<span class="token punctuation">.</span><span class="token function">invoke</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
+  <span class="token literal-property property">role</span><span class="token operator">:</span> <span class="token string">'专家'</span><span class="token punctuation">,</span>
+  <span class="token literal-property property">question</span><span class="token operator">:</span> <span class="token string">'什么是 LangChain？'</span><span class="token punctuation">,</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre></div><h2 id="八、总结对比"><a href="#八、总结对比" class="header-anchor">#</a> 八、总结对比</h2> <table><thead><tr><th>包名</th> <th>作用</th> <th>包含内容</th> <th>依赖关系</th></tr></thead> <tbody><tr><td>@langchain/core</td> <td>核心抽象层</td> <td>接口、类型定义、基础类</td> <td>无依赖</td></tr> <tr><td>@langchain/openai</td> <td>OpenAI 集成</td> <td>GPT-4、Embeddings、Function Calling</td> <td>依赖 @langchain/core</td></tr> <tr><td>@langchain/langgraph</td> <td>图编排框架</td> <td>StateGraph、工作流管理</td> <td>依赖 @langchain/core</td></tr> <tr><td>langchain (主包)</td> <td>完整功能集</td> <td>包含常用功能的一站式包</td> <td>包含多个子包</td></tr></tbody></table> <h2 id="九、为什么要模块化"><a href="#九、为什么要模块化" class="header-anchor">#</a> 九、为什么要模块化？</h2> <ul><li><strong>按需安装</strong>：只安装需要的功能，减小包体积</li> <li><strong>版本独立</strong>：各个集成包可以独立更新</li> <li><strong>解耦依赖</strong>：不使用 OpenAI 就不需要安装 @langchain/openai</li> <li><strong>类型安全</strong>：每个包都有自己的类型定义</li> <li><strong>社区贡献</strong>：方便社区贡献新的集成包</li></ul> <h2 id="十、为什么选择langchain"><a href="#十、为什么选择langchain" class="header-anchor">#</a> 十、为什么选择LangChain</h2> <p>很多程序员在接触 LangChain 时都会产生一个疑问：我直接用 Python 调用 OpenAI 的 API 就能实现对话，为什么要引入 LangChain 这样一个复杂的框架呢？</p> <p>这个时候直接上对比可能是最好的解释，比如什么场景适合手撸代码，什么场景适合使用框架？</p> <h3 id="_10-1-适合手撸代码的场景"><a href="#_10-1-适合手撸代码的场景" class="header-anchor">#</a> 10.1 适合手撸代码的场景</h3> <p>当你只需要实现相对简单的功能时，例如调用大模型进行文本翻译、或者构建一个基础的聊天机器人时，直接上代码就好。</p> <p><strong>好处明显</strong>：</p> <ul><li><strong>完全自主可控</strong>：每一段代码的执行逻辑都清晰可见，没有额外的抽象层，整体过程透明直接。</li> <li><strong>环境轻量</strong>：无需引入庞大的第三方框架，依赖简单，更适合小型或一次性任务。</li> <li><strong>易于调试</strong>：可以直接查看和验证 API 返回的原始数据，问题定位直观高效。</li></ul> <p><strong>相应的问题也很多</strong>，特别对于本身架构能力不足的团队：</p> <ul><li><strong>重复开发工作多</strong>：当功能逐渐复杂（例如需要联网搜索、保存对话历史、处理多种文件格式等），往往需要自行编写大量&quot;粘合&quot;代码，存在重复造轮子的情况。</li> <li><strong>维护成本较高</strong>：如果需要更换模型提供商，或应对模型 API 的升级变更，通常涉及较大范围的代码调整。</li> <li><strong>缺乏统一模式</strong>：在团队协作中，不同开发者对 LLM 的封装方式可能不一致，代码复用性和可维护性较差。</li></ul> <h3 id="_10-2-适合使用框架的场景"><a href="#_10-2-适合使用框架的场景" class="header-anchor">#</a> 10.2 适合使用框架的场景</h3> <p>如果使用 LangChain 框架，在 AI 项目变得复杂后，上述问题几乎都可以规避，也就是这东西可以提升一个草台班子团队的下限。</p> <p><strong>适用场景</strong>：</p> <ul><li>基于检索增强生成（RAG）的问答系统（要求较高）</li> <li>能够自主调用外部工具（如计算器、搜索引擎）的智能助手</li> <li>需要在多个大模型之间灵活切换和对比效果的应用</li></ul> <p><strong>这里的优势是</strong>：</p> <ul><li><strong>统一的模型接口</strong>：无论对接 OpenAI、Anthropic 还是 Hugging Face 等模型，LangChain 都提供一致的调用方式，通常只需调整少量配置即可完成切换。</li> <li><strong>丰富的预制组件</strong>：内置文档加载、文本分割、向量存储、对话记忆等常见模块，可直接组合使用，显著提升开发效率。</li> <li><strong>完善的工具集成</strong>：能够方便地接入搜索引擎、知识库以及各类业务 API，快速扩展应用能力。</li> <li><strong>成熟的高阶模式支持</strong>：针对智能体（Agent）、复杂链式调用等高级场景，LangChain 提供了清晰且可复用的实现模式，减少了自行设计流程的成本。</li></ul> <h3 id="_10-3-对比表格"><a href="#_10-3-对比表格" class="header-anchor">#</a> 10.3 对比表格</h3> <table><thead><tr><th>维度</th> <th>手撸代码</th> <th>框架</th></tr></thead> <tbody><tr><td>项目复杂度</td> <td>简单：单轮对话、简单的文本处理</td> <td>复杂：多轮对话、多步骤推理、RAG、Agent</td></tr> <tr><td>模型依赖</td> <td>单一：只使用单一提供商/单一模型，不打算切换</td> <td>多模型：需要支持多家提供商或本地模型等多种后端</td></tr> <tr><td>外部工具</td> <td>无/少：不需要或仅需极少外部工具</td> <td>多：需要频繁调用搜索、数据库、API 等外部能力</td></tr> <tr><td>开发阶段</td> <td>原型验证：快速验证 Prompt 效果</td> <td>生产级应用：需要可观测性、追踪、评估、持久化</td></tr> <tr><td>团队协作</td> <td>个人/小团队</td> <td>中大型团队：需要统一的代码规范和抽象层</td></tr></tbody></table> <h3 id="_10-4-总结"><a href="#_10-4-总结" class="header-anchor">#</a> 10.4 总结</h3> <p>总结一下就是：</p> <ul><li>如果你只是想体验一下 LLM，或者做一个极简的功能，<strong>直接调用 API 是最高效的</strong>；</li> <li>如果你要构建一个生产级的 AI 应用，特别是涉及 RAG 或 Agent 架构，<strong>LangChain 能为你节省大量的工程化时间</strong>，让你专注于业务逻辑而非基础设施。</li></ul></div> <footer class="page-edit"><!----> <!----></footer> <div class="page-nav"><p class="inner"><span class="prev">
+      ←
+      <a href="/hlsBlog/agent/" class="prev router-link-active">
+        Agent开发简介
+      </a></span> <span class="next"><a href="/hlsBlog/agent/langchain-nextjs-template.html">
+        langchain-nextjs-template模板
+      </a>
+      →
+    </span></p></div> </main></div><div class="global-ui"></div></div>
+    <script src="/hlsBlog/assets/js/app.5d8db86f.js" defer></script><script src="/hlsBlog/assets/js/2.df027c1d.js" defer></script><script src="/hlsBlog/assets/js/1.a043f648.js" defer></script><script src="/hlsBlog/assets/js/48.ead0cb42.js" defer></script>
+  </body>
+</html>
